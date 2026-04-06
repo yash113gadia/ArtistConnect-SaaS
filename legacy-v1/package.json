@@ -1,0 +1,19 @@
+{
+  "name": "qlaa",
+  "version": "1.0.0",
+  "description": "Hyper-local marketplace connecting clients with creative professionals",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces",
+    "build": "npm run build --workspaces",
+    "start": "npm start --workspaces",
+    "install-all": "npm install && npm install --workspaces"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
